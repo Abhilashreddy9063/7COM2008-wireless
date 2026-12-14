@@ -1,0 +1,8 @@
+# Type these inside the ONOS CLI (open it with:  onos localhost)
+app activate org.onosproject.openflow
+app activate org.onosproject.fwd
+app activate org.onosproject.proxyarp
+apps -a -s
+devices
+links
+hosts

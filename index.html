@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cloud Notes - 25113266</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f4f6f8; color: #1d2733; }
+    header { background: #0b3d63; color: #ffffff; padding: 28px 20px; text-align: center; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 20px; }
+    section { background: #ffffff; border-radius: 8px; padding: 18px 22px; margin-bottom: 18px;
+              box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    h2 { color: #0b3d63; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #c9d3dd; padding: 8px; text-align: left; }
+    th { background: #e8eef4; }
+    footer { text-align: center; font-size: 0.9em; color: #5a6b7b; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hello from the Cloud!</h1>
+    <p>A static website hosted on Render.com for 7COM2008 Wireless, Mobile and Cloud Networking</p>
+    <p>Student ID: 25113266</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About this page</h2>
+      <p>This page is stored in a GitHub repository and published by Render.com as a
+         <strong>Static Site</strong>. Render pulls the repository, copies the files to its
+         global content delivery network and serves them over HTTPS. Every new commit to the
+         main branch triggers an automatic redeploy.</p>
+      <p>In the coursework, host H1 inside a Mininet emulation reaches this page through
+         three switches and a NAT gateway, and displays it in a text browser in its xterm.</p>
+    </section>
+
+    <section>
+      <h2>Cloud service models</h2>
+      <table>
+        <tr><th>Model</th><th>Provider manages</th><th>Customer manages</th><th>Example</th></tr>
+        <tr><td>IaaS</td><td>Hardware, virtualisation, network</td><td>OS, runtime, apps, data</td><td>Virtual machines</td></tr>
+        <tr><td>PaaS</td><td>Everything up to the runtime</td><td>Application code and data</td><td>Render.com web services</td></tr>
+        <tr><td>SaaS</td><td>The whole application</td><td>Users, access and data</td><td>Web e-mail</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Emulated path to this page</h2>
+      <ol>
+        <li>H1 (10.0.0.1) sends the request to switch s1.</li>
+        <li>s1 forwards it through s2 and s3.</li>
+        <li>The NAT gateway (10.0.0.254) translates the address and sends it to the internet.</li>
+        <li>DNS (8.8.8.8) resolves the onrender.com name and Render returns this page.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>7COM2008 Coursework Task 3 - University of Hertfordshire - 2026/27</p>
+  </footer>
+</body>
+</html>

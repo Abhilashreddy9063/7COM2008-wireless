@@ -1,0 +1,126 @@
+{
+  "devices": {
+    "of:0000000000000001": {
+      "basic": {
+        "name": "Room A switch",
+        "locType": "grid",
+        "gridX": 420,
+        "gridY": 330
+      }
+    },
+    "of:0000000000000002": {
+      "basic": {
+        "name": "Room B switch",
+        "locType": "grid",
+        "gridX": 150,
+        "gridY": 330
+      }
+    },
+    "of:0000000000000003": {
+      "basic": {
+        "name": "Room C switch",
+        "locType": "grid",
+        "gridX": 150,
+        "gridY": 120
+      }
+    },
+    "of:0000000000000004": {
+      "basic": {
+        "name": "Room D switch",
+        "locType": "grid",
+        "gridX": 420,
+        "gridY": 120
+      }
+    },
+    "of:0000000000000005": {
+      "basic": {
+        "name": "Room E switch",
+        "locType": "grid",
+        "gridX": 700,
+        "gridY": 700
+      }
+    },
+    "of:0000000000000006": {
+      "basic": {
+        "name": "Room F switch",
+        "locType": "grid",
+        "gridX": 950,
+        "gridY": 700
+      }
+    },
+    "of:0000000000000007": {
+      "basic": {
+        "name": "Server Room switch",
+        "locType": "grid",
+        "gridX": 900,
+        "gridY": 150
+      }
+    }
+  },
+  "hosts": {
+    "00:00:00:00:00:01/None": {
+      "basic": {
+        "name": "H1 Room A",
+        "locType": "grid",
+        "gridX": 420,
+        "gridY": 450
+      }
+    },
+    "00:00:00:00:00:02/None": {
+      "basic": {
+        "name": "H2 Room B",
+        "locType": "grid",
+        "gridX": 60,
+        "gridY": 420
+      }
+    },
+    "00:00:00:00:00:03/None": {
+      "basic": {
+        "name": "H3 Room C",
+        "locType": "grid",
+        "gridX": 60,
+        "gridY": 60
+      }
+    },
+    "00:00:00:00:00:04/None": {
+      "basic": {
+        "name": "H4 Room D",
+        "locType": "grid",
+        "gridX": 520,
+        "gridY": 40
+      }
+    },
+    "00:00:00:00:00:05/None": {
+      "basic": {
+        "name": "H5 Room E",
+        "locType": "grid",
+        "gridX": 700,
+        "gridY": 820
+      }
+    },
+    "00:00:00:00:00:06/None": {
+      "basic": {
+        "name": "H6 Room F",
+        "locType": "grid",
+        "gridX": 950,
+        "gridY": 820
+      }
+    },
+    "00:00:00:00:01:01/None": {
+      "basic": {
+        "name": "Server 1",
+        "locType": "grid",
+        "gridX": 830,
+        "gridY": 40
+      }
+    },
+    "00:00:00:00:01:02/None": {
+      "basic": {
+        "name": "Server 2",
+        "locType": "grid",
+        "gridX": 1000,
+        "gridY": 40
+      }
+    }
+  }
+}
